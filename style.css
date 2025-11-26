@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightblue;
+    padding-top: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.btn {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+p {
+    font-size: 18px;
+    padding-left: 10px;
+}
+
+img {
+    width: 100px;
+    margin-top: 20px;
+    margin-left: 10px;
+    border: 1px solid black;
+}
